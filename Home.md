@@ -7,5 +7,5 @@
 * 0.3 - Added and tested File and Image fields
 
 ## Roadmap:
- * 0.3.1 - Allow setting config options from settings.py
+ * 0.3.1 - Set config options from settings.py
  * 0.3.2 - Add helper functions
