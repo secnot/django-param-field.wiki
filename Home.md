@@ -4,14 +4,14 @@
 ## Releases:
 
 ### 0.2.x
-First commit
+First release.
 
 ### 0.3.x
 
-  + 0.3.0 - Added File and Image field support
+  + 0.3.0 - Added File and Image field support.
   + 0.3.1 
     * Added max_digits and max_decimals options to Decimal field.  
-    * TextArea now uses Textarea widget
+    * TextArea now uses Textarea widget.
   + 0.3.2
 
 ## Roadmap:
