@@ -12,7 +12,8 @@ First release.
   + 0.3.1 
     * Added max_digits and max_decimals options to Decimal field.  
     * TextArea now uses Textarea widget.
-  + 0.3.2
+
+### 0.4.x
 
 ## Roadmap:
 * 0.4.0 - Set config options from settings.py
