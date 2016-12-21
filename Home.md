@@ -14,9 +14,8 @@ First release.
     * TextArea now uses Textarea widget.
 
 ### 0.4.x
-  + 0.4.0 - Moved config constants to **settings.py**
+  + 0.4.0 - Moved config constants to settings.py
 
 
 ## Roadmap:
-* 0.4.0 - Set config options from settings.py
 * 0.4.1 - Add helper functions
